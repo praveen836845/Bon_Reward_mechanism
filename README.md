@@ -98,23 +98,26 @@ npm run test:reward
 ## 💳 Payment Processing
 
 ```typescript
+
 // Example payment request
-POST /api/bills/pay
+curl --location 'http://localhost:3000/api/bills/68c521513fab75fc4577cdd0'
+
+curl --location 'http://localhost:3000/api/bills/pay' \
+--header 'Content-Type: application/json' \
+--data '
+
+
 {
-  "billId": "bill_id_here",
-  "paymentMethod": "credit_card"
+    "billId": "68c521513fab75fc4577cdde", 
+    "userId" : "68c521513fab75fc4577cdd0",
+    "amount" : 225
 }
 
-// Response includes payment result and potential reward
-{
-  "success": true,
-  "data": {
-    "bill": { /* updated bill */ },
-    "payment": { "transactionId": "uuid" },
-    "reward": { /* reward details if eligible */ }
-  },
-  "message": "Payment successful and reward issued!"
-}
+'
+
+
+curl --location 'http://localhost:3000/api/rewards/68c521513fab75fc4577cdd0'
+```
 ```
 
 ## 🎁 Reward Logic
