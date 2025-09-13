@@ -1,0 +1,60 @@
+{
+  "name": "bon-rewards-system",
+  "version": "1.0.0",
+  "description": "Production-ready BON rewards system for tracking bill payments and issuing gift cards",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only -r tsconfig-paths/register src/server.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:flow": "ts-node -r tsconfig-paths/register src/scripts/testFlow.ts",
+    "test:reward": "ts-node -r tsconfig-paths/register src/scripts/rewardEligibleTest.ts",
+    "seed": "ts-node -r tsconfig-paths/register src/scripts/seedData.ts",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^6.11.2",
+    "helmet": "^7.2.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.7",
+    "uuid": "^9.0.1",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.23",
+    "@types/jest": "^29.5.14",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/mongoose": "^5.11.97",
+    "@types/node": "^20.19.13",
+    "@types/uuid": "^9.0.8",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.1",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.2.0",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.5.4"
+  },
+  "keywords": [
+    "rewards",
+    "fintech",
+    "nodejs",
+    "typescript",
+    "mongodb"
+  ],
+  "author": "BON Engineering Team",
+  "license": "MIT"
+}

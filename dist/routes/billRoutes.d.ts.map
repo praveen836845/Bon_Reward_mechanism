@@ -1,0 +1,1 @@
+{"version":3,"file":"billRoutes.d.ts","sourceRoot":"","sources":["../../src/routes/billRoutes.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AAOjC,qBAAa,UAAU;IACd,MAAM,EAAE,MAAM,CAAC;IACtB,OAAO,CAAC,cAAc,CAAkB;;IAQxC,OAAO,CAAC,sBAAsB;IAa9B,OAAO,CAAC,gBAAgB;CAOzB"}
